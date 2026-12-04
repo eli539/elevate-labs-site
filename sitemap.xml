@@ -51,4 +51,22 @@
       <xhtml:link rel="alternate" hreflang="x-default" href="https://elevate-il.net/mika-draws/"/>
    </url>
   <url><loc>https://elevate-il.net/overburn/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+   <url>
+      <loc>https://elevate-il.net/keptgo/</loc>
+      <lastmod>2026-12-04</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.8</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://elevate-il.net/keptgo/"/>
+      <xhtml:link rel="alternate" hreflang="he" href="https://elevate-il.net/keptgo/he/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://elevate-il.net/keptgo/"/>
+   </url>
+   <url>
+      <loc>https://elevate-il.net/keptgo/he/</loc>
+      <lastmod>2026-12-04</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.8</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://elevate-il.net/keptgo/"/>
+      <xhtml:link rel="alternate" hreflang="he" href="https://elevate-il.net/keptgo/he/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://elevate-il.net/keptgo/"/>
+   </url>
 </urlset>

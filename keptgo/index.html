@@ -1,74 +1,117 @@
 <!doctype html>
-<html lang="en" data-lang="en" dir="ltr">
+<html lang="en" dir="ltr">
 <head>
 <meta name="apple-itunes-app" content="app-id=6833384695">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Never forget what matters to you — Kept&amp;Go by ELEVATE</title>
-<meta name="description" content="Kept&Go: voice or screenshot to smart WhatsApp follow-up reminders.">
+<title>Kept&amp;Go – Never forget who to get back to | WhatsApp follow-up reminders for iPhone</title>
+<meta name="description" content="Kept&amp;Go is an iPhone follow-up reminder app. Say it, confirm in one tap, and get a reminder with your WhatsApp message ready. Works in English and Hebrew.">
+<link rel="canonical" href="https://elevate-il.net/keptgo/">
+<link rel="alternate" hreflang="en" href="https://elevate-il.net/keptgo/">
+<link rel="alternate" hreflang="he" href="https://elevate-il.net/keptgo/he/">
+<link rel="alternate" hreflang="x-default" href="https://elevate-il.net/keptgo/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://elevate-il.net/keptgo/">
+<meta property="og:title" content="Kept&amp;Go – Never forget who to get back to">
+<meta property="og:description" content="Say it. Confirm in one tap. Get a reminder with your WhatsApp message ready. iPhone app by ELEVATE Apps.">
+<meta property="og:image" content="https://elevate-il.net/og-image.jpg">
+<meta property="og:locale" content="en_US">
+<link rel="icon" href="../favicon.ico">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&amp;family=Rubik:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<style>
-:root{--navy:#101741;--amber:#FFB938;--ink:#141A3D;--mute:#5A6486;--bg:#EEF2FB;--card:#fff}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,Rubik,system-ui,sans-serif}
-html[data-lang=he] body{font-family:Rubik,Inter,system-ui,sans-serif}
-header{background:var(--navy);color:#fff;padding:20px 20px 28px}
-.wrap{max-width:760px;margin:0 auto}
-.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{direction:ltr;unicode-bidi:isolate;display:flex;align-items:center;gap:10px;font:700 22px Inter,sans-serif;color:#fff;text-decoration:none}
-.brand i{width:34px;height:34px;border-radius:10px;background:var(--amber);display:inline-flex;align-items:center;justify-content:center}
-.brand b{color:var(--amber)}
-.lang{display:flex;gap:6px}
-.lang button{border:1.5px solid #3A4590;background:none;color:#fff;border-radius:18px;padding:6px 14px;font:600 14px inherit;cursor:pointer}
-html[data-lang=en] .lang [data-set=en],html[data-lang=he] .lang [data-set=he]{background:var(--amber);color:var(--navy);border-color:var(--amber)}
-h1{margin:28px 0 4px;font-size:34px;line-height:1.2}
-.sub{color:#B9C2F2;font-size:14px}
-main{max-width:760px;margin:-8px auto 0;padding:0 20px 56px}
-.card{background:var(--card);border-radius:24px;padding:28px 26px;margin-top:20px;box-shadow:0 4px 14px rgba(23,32,95,.06)}
-h2{font-size:19px;margin:26px 0 6px}
-h2:first-child{margin-top:0}
-p,li{color:#2B3358}
-ul{padding-inline-start:22px}
-a{color:#2A5FE8}
-nav.foot{display:flex;gap:18px;flex-wrap:wrap;margin-top:26px;font-size:14px}
-footer{text-align:center;color:var(--mute);font-size:13px;padding:0 20px 40px}
-html[data-lang=en] [lang=he],html[data-lang=he] [lang=en]{display:none}
-.store{display:inline-block;margin:6px 0 2px}.store img{height:48px;width:auto;display:block}
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
+<style>:root{--navy:#101741;--amber:#FFB938;--amber-d:#E09A00;--ink:#101741;--mute:#5B6584;--bg:#F6F8FC;--line:#DDE3F0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Rubik,-apple-system,system-ui,Arial,sans-serif}
+img{max-width:100%}a{color:inherit}.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+nav.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;direction:ltr;unicode-bidi:isolate}
+.brand b{font-weight:800;font-size:24px;line-height:1;display:block}.brand b i{font-style:normal;color:var(--amber-d)}
+.brand small{display:block;font-size:12px;color:var(--mute);margin-top:3px}
+.links{display:flex;align-items:center;gap:26px;font-size:15px;color:var(--mute)}
+.links>a{text-decoration:none}.links>a:hover{color:var(--ink)}
+.lang{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.lang a{font:700 14px Rubik,sans-serif;padding:6px 14px;text-decoration:none;color:var(--ink)}.lang a.on{background:var(--amber)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:60px 0 50px}
+.eyebrow{font-size:14px;font-weight:700;color:var(--amber-d);letter-spacing:.4px;margin-bottom:14px}
+h1{margin:0;font-size:clamp(40px,6vw,66px);line-height:1.06;font-weight:800;letter-spacing:-1px}h1 em{font-style:normal;color:var(--amber-d)}
+.lead{font-size:clamp(18px,2.2vw,22px);line-height:1.5;color:var(--mute);margin:24px 0 30px;max-width:640px}
+.cta{display:flex;align-items:center;flex-wrap:wrap;gap:20px}.store img{height:54px;width:auto;display:block}.cta span{font-size:14px;color:var(--mute)}
+.pill{display:inline-block;background:var(--amber);color:var(--navy);font-weight:800;font-size:14px;padding:7px 16px;border-radius:99px;margin-top:26px}
+.phone{width:270px;border-radius:36px;border:8px solid #0B0E24;overflow:hidden;box-shadow:0 30px 60px rgba(16,23,65,.25);background:#0B0E24;margin-inline:auto}.phone img{display:block;width:100%;height:auto}
+section{padding:50px 0}h2{margin:8px 0 30px;font-size:clamp(30px,4vw,42px);font-weight:800;text-align:center;line-height:1.15}h2.l{text-align:start}
+.kick{font-size:14px;font-weight:800;color:var(--amber-d);letter-spacing:1px;margin-bottom:8px}.kick.c{text-align:center}
+.sec-sub{margin:-18px auto 28px;text-align:center;font-size:18px;color:var(--mute)}
+.pain{background:var(--navy);color:#fff;padding:70px 0}.pain .kick{color:var(--amber)}.pain h2{text-align:start;margin:0;font-size:clamp(32px,4.4vw,46px)}
+.pain-top{display:flex;align-items:center;gap:60px;justify-content:space-between}.pp{font-size:19px;color:#B9C2F2;line-height:1.55;margin:18px 0 0;max-width:620px}.melt{flex:none}
+.scens{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:26px}
+.scen{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:26px}.scen .ico{font-size:34px;line-height:1}.scen h3{font-size:21px;font-weight:800;margin:14px 0 6px;color:#fff}.scen p{font-size:15px;color:#B9C2F2;line-height:1.5;margin:0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}.step{text-align:center}
+.num{width:46px;height:46px;border-radius:23px;background:var(--amber);font-weight:800;font-size:22px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+.step h3{margin:0;font-size:24px;font-weight:800}.step p{font-size:16px;color:var(--mute);margin:6px auto 22px;max-width:300px;line-height:1.45}
+.phone.sm{width:200px;border-width:7px;border-radius:28px 28px 0 0;border-bottom:0;height:340px;box-shadow:0 20px 40px rgba(16,23,65,.2)}
+.video{max-width:900px;margin:0 auto;border-radius:24px;overflow:hidden;background:var(--navy);box-shadow:0 30px 60px rgba(16,23,65,.25);aspect-ratio:16/9}.video iframe,.video img{width:100%;height:100%;display:block;border:0;object-fit:cover}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.feat{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px 26px 0;display:flex;flex-direction:column;overflow:hidden;height:450px}
+.feat h3{margin:0;font-size:21px;font-weight:800}.feat p{margin:6px 0 16px;font-size:15px;color:var(--mute);line-height:1.45}
+.tag{background:var(--amber);color:var(--navy);font-weight:800;font-size:12px;padding:3px 10px;border-radius:99px;margin-inline-start:8px;vertical-align:middle}
+.feat .phone{width:170px;border-radius:28px 28px 0 0;border-width:7px;border-bottom:0;margin-top:auto;box-shadow:0 20px 40px rgba(16,23,65,.2)}
+.auds{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.aud{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}.aud i{display:block;width:10px;height:10px;border-radius:5px;background:var(--amber);margin-bottom:12px}.aud h3{margin:0;font-size:19px;font-weight:800}.aud p{margin:6px 0 0;font-size:15px;color:var(--mute);line-height:1.5}
+.trust{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:60px 0}.trust h2{font-size:clamp(28px,3.6vw,38px);margin-bottom:28px}
+.trs{display:grid;grid-template-columns:repeat(2,1fr);gap:26px 60px}.tr{display:flex;gap:14px}.tr svg{flex:none;margin-top:3px}.tr h3{margin:0;font-size:18px;font-weight:800}.tr p{margin:0;font-size:15px;color:var(--mute);line-height:1.5}
+.faq{max-width:820px;margin:0 auto}.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 22px;margin-bottom:12px}.faq summary{cursor:pointer;font-weight:700;font-size:18px}.faq p{margin:10px 0 0;color:var(--mute)}
+.final{text-align:center;padding:30px 0 70px}.final h2{margin-bottom:22px}.final .store{display:flex;justify-content:center}
+footer{background:var(--navy);color:#B9C2F2;padding:34px 0;font-size:14px;line-height:1.6}footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}footer strong{color:#fff;font-size:18px;font-weight:800;direction:ltr;unicode-bidi:isolate}footer strong i{font-style:normal;color:var(--amber)}footer a{text-decoration:none;margin-inline-end:18px}footer p{margin:14px 0 0;max-width:900px}
+@media(max-width:1000px){.grid{grid-template-columns:1fr 1fr}.auds{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:36px}.links>a{display:none}.pain-top{flex-direction:column;align-items:flex-start}.melt{align-self:center}.scens,.steps{grid-template-columns:1fr}}
+@media(max-width:600px){.grid,.auds,.trs{grid-template-columns:1fr}.wrap{padding:0 18px}}
 </style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Kept&Go", "operatingSystem": "iOS", "applicationCategory": "BusinessApplication", "description": "Kept&Go is an iPhone follow-up reminder app. Say it, confirm in one tap, and get a reminder with your WhatsApp message ready. Works in English and Hebrew.", "url": "https://elevate-il.net/keptgo/", "image": "https://elevate-il.net/keptgo/icon.png", "inLanguage": "en", "installUrl": "https://apps.apple.com/app/id6833384695", "sameAs": ["https://apps.apple.com/app/id6833384695"], "publisher": {"@type": "Organization", "name": "ELEVATE", "url": "https://elevate-il.net/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "What is Kept&Go?", "acceptedAnswer": {"@type": "Answer", "text": "An iPhone app that helps you remember who you need to get back to. You say it out loud, confirm with one tap, and at the right time you get a reminder with your WhatsApp message ready to send."}}, {"@type": "Question", "name": "Does Kept&Go send WhatsApp messages by itself?", "acceptedAnswer": {"@type": "Answer", "text": "No. The message is prepared for you and you always press send yourself."}}, {"@type": "Question", "name": "Do I need an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no account, and your reminders stay on your phone."}}, {"@type": "Question", "name": "Does it work in Hebrew?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The app works in both English and Hebrew, in full."}}, {"@type": "Question", "name": "Is Kept&Go affiliated with WhatsApp?", "acceptedAnswer": {"@type": "Answer", "text": "No. Kept&Go is an independent app by ELEVATE Apps and is not affiliated with, endorsed by, or sponsored by WhatsApp or Meta."}}]}]</script>
 </head>
 <body>
-<header><div class="wrap">
- <div class="top"><a class="brand" href="./"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-5l-4 4v-4H7a3 3 0 0 1-3-3z" fill="#101741" stroke="#101741" stroke-width="1.5"/><path d="m8.5 9.2 2.4 2.4 4.6-4.6" stroke="#fff" stroke-width="2.2"/></svg></i>Kept<b>&amp;</b>Go</a>
- <div class="lang"><button data-set="en">EN</button><button data-set="he">עברית</button></div></div>
- <h1><span lang="en">Never forget what matters to you</span><span lang="he">אל תשכח מה שחשוב לך</span></h1>
- <div class="sub"><span lang="en">Last updated: 10 November 2026</span><span lang="he">עודכן לאחרונה: 10 בנובמבר 2026</span></div>
-</div></header>
+<nav class="top"><div class="wrap">
+ <a class="brand" href="./"><svg width="44" height="40" viewBox="0 0 690 630" aria-hidden="true"><rect x="45" y="35" width="595" height="460" rx="50" fill="#FFB938"/><path d="M195 480v85q0 28 28 18l122-90v-13z" fill="#FFB938"/><path d="M130 280l75 80 165-170M310 315l80 80 165-165" fill="none" stroke="#101741" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Kept<i>&amp;</i>Go</b><small>by ELEVATE Apps</small></span></a>
+ <div class="links"><a href="#how">How it works</a><a href="#features">Features</a><a href="#who">Who it's for</a><a href="#faq">FAQ</a><div class="lang"><a class="on" href="./" hreflang="en" lang="en">EN</a><a href="he/" hreflang="he" lang="he">עב</a></div></div>
+</div></nav>
 <main>
-<div class="card">
-<div lang="en">
-<h2>Never forget what matters to you.</h2>
-<p>Kept&amp;Go is made so you never forget who you need to get back to with an answer, and about what — or to try again with the person you called who didn’t pick up. We remind you, and manage the reminders you’ve already managed to forget. When the time comes, you get a notification on your screen.</p>
-<p>Say it out loud: Kept&amp;Go finds who, what and when, you tap to confirm, and the message is ready to send. (WhatsApp screenshot reading is coming in a later version.)</p>
-<ul><li>Zero typing — just say it</li><li>Matches people to your contacts on your device</li><li>No account, your data stays on your phone</li><li>You always press send yourself</li><li>Works in English and Hebrew</li></ul>
-<p><a class="store" href="https://apps.apple.com/app/id6833384695?ct=keptgo-page" aria-label="Download Kept&amp;Go on the App Store"><img src="badges/appstore-en-black.svg" alt="Download on the App Store"></a></p>
-</div>
-<div lang="he">
-<h2>אל תשכח מה שחשוב לך</h2>
-<p>האפליקציה נוצרה כדי שלא תשכח למי אתה צריך לחזור עם תשובה ובאיזה נושא, או לנסות שוב להתקשר לאדם שחיפשת ולא ענה לך. אנחנו נזכיר לך וננהל לך את התזכורות שכבר הספקת לשכוח. נשלח לך התראה במסך לתזכורת.</p>
-<p>תגיד בקול: Kept&amp;Go מזהה מי, מה ומתי, אתה מאשר בלחיצה וההודעה מוכנה לשליחה. (קריאת צילומי מסך מוואטסאפ תגיע בגרסה מאוחרת יותר.)</p>
-<ul><li>בלי להקליד — פשוט אומרים</li><li>התאמת אנשים לאנשי הקשר במכשיר שלך</li><li>בלי חשבון, המידע נשאר בטלפון שלך</li><li>אתה תמיד לוחץ על שליחה בעצמך</li><li>עובדת בעברית ובאנגלית</li></ul>
-<p><a class="store" href="https://apps.apple.com/app/id6833384695?ct=keptgo-page" aria-label="הורדת Kept&amp;Go ב-App Store"><img src="badges/appstore-he-black.svg" alt="הורדה ב-App Store"></a></p>
-</div>
-<nav class="foot"><span lang="en"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></span><span lang="he"><a href="privacy.html">פרטיות</a><a href="terms.html">תנאי שימוש</a><a href="support.html">תמיכה</a></span></nav>
-</div>
+<div class="wrap"><div class="hero">
+ <div>
+  <div class="eyebrow">FOLLOW-UP REMINDER APP FOR IPHONE · WHATSAPP-READY</div>
+  <h1>Never forget who to <em>get back to.</em></h1>
+  <p class="lead">Say it out loud. Confirm in one tap. When the time comes, your reminder arrives with the WhatsApp message already written.</p>
+  <div class="cta"><a class="store" href="https://apps.apple.com/app/id6833384695?ct=keptgo-page-hero-en" aria-label="Kept&amp;Go App Store"><img src="badges/appstore-en-black.svg" alt="Download on the App Store" width="162" height="54"></a><span>By ELEVATE Apps · iPhone</span></div>
+  <div class="pill">Full Hebrew version · גרסה בעברית מלאה</div>
+ </div>
+ <div><div class="phone"><img src="assets/record.jpg" alt="Kept&amp;Go recording screen" width="540" height="1170"></div></div>
+</div></div>
+
+<section class="pain"><div class="wrap">
+ <div class="pain-top"><div><div class="kick">THE PROBLEM</div><h2>Time melts. Follow-ups slip through.</h2><p class="pp">One call you meant to return. One quote you promised for the morning. A day full of small commitments, and your memory is the only system holding them.</p></div><div class="melt"><svg viewBox="0 0 360 420" width="300" height="350" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB938"/><stop offset="1" stop-color="#FFB938" stop-opacity=".15"/></linearGradient></defs><path d="M60 150a120 120 0 0 1 240 0v40c0 18-10 26-14 44 -4 24 6 58-10 58s-8-40-20-40-6 70-24 70-8-100-22-100-4 90-22 90-10-70-26-70-2 60-18 60-8-40-12-60c-6-20-12-30-12-52z" fill="url(#g)"/><circle cx="180" cy="150" r="96" fill="#101741" opacity=".9"/><path d="M180 150V88M180 150l44 24" stroke="#FFB938" stroke-width="9" stroke-linecap="round"/><circle cx="180" cy="150" r="9" fill="#FFB938"/><g fill="#fff" opacity=".6"><circle cx="180" cy="64" r="4"/><circle cx="180" cy="236" r="4"/><circle cx="84" cy="150" r="4"/><circle cx="276" cy="150" r="4"/></g></svg></div></div>
+ <div class="scens"><div class="scen"><div class="ico" aria-hidden="true">🧒</div><h3>Pick up the kids at 4:30</h3><p>You are in a meeting, the reminder is nowhere, and the clock keeps moving.</p></div><div class="scen"><div class="ico" aria-hidden="true">📄</div><h3>The quote is due at 9:00</h3><p>Send it late and the deal goes to someone who answered first.</p></div><div class="scen"><div class="ico" aria-hidden="true">📞</div><h3>They did not pick up</h3><p>You wanted to try again, and then the day happened.</p></div></div>
+</div></section>
+
+<section id="how"><div class="wrap"><div class="kick c">HOW IT WORKS</div><h2>Three steps. No typing.</h2><div class="steps"><div class="step"><div class="num">1</div><h3>Say it</h3><p>Speak the reminder in English or Hebrew.</p><div class="phone sm"><img src=assets/record.jpg alt="" loading="lazy" width="540" height="1170"></div></div><div class="step"><div class="num">2</div><h3>Confirm in one tap</h3><p>Who, what, when and how, ready to adjust.</p><div class="phone sm"><img src=assets/confirm.jpg alt="" loading="lazy" width="540" height="1170"></div></div><div class="step"><div class="num">3</div><h3>Get reminded, message ready</h3><p>At the right time, your WhatsApp message is waiting. You press send.</p><div class="phone sm"><img src=assets/attach.jpg alt="" loading="lazy" width="540" height="1170"></div></div></div></div></section>
+
+<section id="video"><div class="wrap"><h2>See it in action</h2><p class="sec-sub">Real screens from the app. Sample names only.</p>
+ <div class="video" id="kgvideo"><img src="assets/keptgo-30s.gif" alt="Kept&amp;Go" loading="lazy" width="960" height="540"></div></div></section>
+
+<section id="features"><div class="wrap"><h2>And everything around it</h2><div class="grid"><div class="feat"><h3>Files and links<span class=tag>PRO</span></h3><p>Saved once, attached in seconds.</p><div class="phone"><img src=assets/attach.jpg alt="" loading="lazy" width="540" height="1170"></div></div><div class="feat"><h3>Drafts</h3><p>Interrupted? Your reminder is kept for 24 hours.</p><div class="phone"><img src=assets/drafts.jpg alt="" loading="lazy" width="540" height="1170"></div></div><div class="feat"><h3>One calendar</h3><p>See every follow-up, day by day.</p><div class="phone"><img src=assets/calendar.jpg alt="" loading="lazy" width="540" height="1170"></div></div><div class="feat"><h3>Key dates</h3><p>Birthdays, anniversaries, car service: reminded at 9:00.</p><div class="phone"><img src=assets/home.jpg alt="" loading="lazy" width="540" height="1170"></div></div></div></div></section>
+
+<section id="who"><div class="wrap"><div class="kick c">WHO IT'S FOR</div><h2>Built for people who owe a reply</h2><div class="auds"><div class="aud"><i></i><h3>Sales and account managers</h3><p>Every lead and client gets a follow-up that actually happens.</p></div><div class="aud"><i></i><h3>Freelancers and small business</h3><p>Quotes, invoices and callbacks, answered on time.</p></div><div class="aud"><i></i><h3>Parents</h3><p>Pickups, school messages and the things that cannot wait.</p></div><div class="aud"><i></i><h3>Anyone juggling people</h3><p>If you often say "I will get back to you", this is for you.</p></div></div></div></section>
+
+<section class="trust"><div class="wrap"><div class="kick">YOU STAY IN CONTROL</div><h2 class="l">Private by design</h2><div class="trs"><div class="tr"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#E09A00" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg><div><h3>You always press send</h3><p>The message is prepared for you. Nothing is sent without you.</p></div></div><div class="tr"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#E09A00" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg><div><h3>No account</h3><p>Your reminders stay on your phone.</p></div></div><div class="tr"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#E09A00" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg><div><h3>Contacts matched on your device</h3><p>Names are matched to your contacts locally.</p></div></div><div class="tr"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#E09A00" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg><div><h3>English and Hebrew, in full</h3><p>Right-to-left included.</p></div></div></div></div></section>
+
+<section id="faq"><div class="wrap"><div class="kick c">FAQ</div><h2>Questions people ask</h2><div class="faq"><details><summary>What is Kept&amp;Go?</summary><p>An iPhone app that helps you remember who you need to get back to. You say it out loud, confirm with one tap, and at the right time you get a reminder with your WhatsApp message ready to send.</p></details><details><summary>Does Kept&amp;Go send WhatsApp messages by itself?</summary><p>No. The message is prepared for you and you always press send yourself.</p></details><details><summary>Do I need an account?</summary><p>No. There is no account, and your reminders stay on your phone.</p></details><details><summary>Does it work in Hebrew?</summary><p>Yes. The app works in both English and Hebrew, in full.</p></details><details><summary>Is Kept&amp;Go affiliated with WhatsApp?</summary><p>No. Kept&amp;Go is an independent app by ELEVATE Apps and is not affiliated with, endorsed by, or sponsored by WhatsApp or Meta.</p></details></div></div></section>
+
+<div class="final"><div class="wrap"><h2>Never forget who to get back to.</h2><a class="store" href="https://apps.apple.com/app/id6833384695?ct=keptgo-page-footer-en" aria-label="Kept&amp;Go App Store"><img src="badges/appstore-en-black.svg" alt="Download on the App Store" width="162" height="54" loading="lazy"></a></div></div>
 </main>
-<footer>Kept&amp;Go by ELEVATE · <a href="mailto:info@elevate-il.net">info@elevate-il.net</a></footer>
+<footer><div class="wrap"><div class="row"><strong>Kept<i>&amp;</i>Go · by ELEVATE Apps</strong><span><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a><a href="mailto:info@elevate-il.net">info@elevate-il.net</a></span></div><p>WhatsApp is a trademark of WhatsApp LLC. Kept&amp;Go is not affiliated with, endorsed by, or sponsored by WhatsApp or Meta. App Store is a service mark of Apple Inc.</p></div></footer>
 <script>
-(function(){var q=new URLSearchParams(location.search).get('lang');var s=null;try{s=localStorage.getItem('kg-lang')}catch(e){}
-var l=q||s||((navigator.language||'').slice(0,2)==='he'?'he':'en');
-function set(l){document.documentElement.setAttribute('data-lang',l);document.documentElement.dir=l==='he'?'rtl':'ltr';document.documentElement.lang=l;try{localStorage.setItem('kg-lang',l)}catch(e){}}
-set(l);document.addEventListener('click',function(e){var b=e.target.closest('[data-set]');if(b)set(b.getAttribute('data-set'))})})();
+// Set KG_YT_ID to the YouTube video ID once the video is uploaded (Unlisted/Public). Until then the page shows the GIF.
+var KG_YT_ID='';
+if(KG_YT_ID){var v=document.getElementById('kgvideo');v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+KG_YT_ID+'?rel=0" title="Kept&Go" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>';}
 </script>
 </body>
 </html>
